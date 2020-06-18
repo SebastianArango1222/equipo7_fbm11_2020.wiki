@@ -1,0 +1,6 @@
+Los estudiantes de la Institución Educativa Félix de Bedout Moreno presentan una dificultad al momento de elegir los diferentes integrantes del gobierno escolar, los cuales son el personero, contralor y mediador escolar de cada año.
+La causa de que algunos estudiantes no tengan total claridad de las propuestas de los participantes del gobierno escolar, es porque estos presentan sus propuestas de manera presencial durante una clase y solo un día al año, generando confusión y des-entendimiento en los estudiantes.
+Los estudiantes de la Institución Educativa Félix de Bedout Moreno
+ no tienen claridad o no tienen evidencia si las propuestas realizadas están siendo cumplidas como el personero y el contralor lo plantearon delante de toda la entidad Institución Educativa Félix de Bedout Moreno
+educativa.
+Los estudiantes no tienen la posibilidad o capacidad de opinar, dar un consejo o sugerencias frente a la manera en la que se está llevando a cabo las propuestas de personero y contralor escolar o sobre cómo algunos aspectos podrían ser mejorados dentro de la Institución Educativa.
