@@ -1,1 +1,1 @@
-![](https://i.ibb.co/9Vr4b15/interesados.png)
+![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/interesados.png)
