@@ -1,3 +1,1 @@
-![](https://i.ibb.co/kGN56Zj/123.png)
-![](https://i.ibb.co/xmng6sv/321.png)
-![](https://i.ibb.co/j4hYZcS/132.png)
+![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/Visi%C3%B3n.jpg)
