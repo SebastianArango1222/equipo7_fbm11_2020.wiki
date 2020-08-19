@@ -1,1 +1,1 @@
-[Modelo OOUX](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/modelo%20ooux.jpg)
+![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/modelo%20ooux.jpg)
