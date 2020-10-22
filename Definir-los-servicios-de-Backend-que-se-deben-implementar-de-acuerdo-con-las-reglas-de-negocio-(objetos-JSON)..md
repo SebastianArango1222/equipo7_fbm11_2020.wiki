@@ -1,1 +1,2 @@
 ![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/Screenshot_20201022_093823.jpg?raw=true)
+![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/Screenshot_20201022_093846.jpg?raw=true)
