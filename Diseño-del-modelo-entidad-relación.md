@@ -1,0 +1,1 @@
+[Modelo entidad-relación](https://app.diagrams.net/#G1mAxNTQHjfK0LpO48OnfsIAP4i7lnvUJS)
