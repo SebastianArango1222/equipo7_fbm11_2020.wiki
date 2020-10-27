@@ -1,0 +1,1 @@
+[Modelo relacional cuadro](https://app.diagrams.net/#G1rCBjoM0mN6BKJgOmL5KCIgeeBX9MDpMt)
