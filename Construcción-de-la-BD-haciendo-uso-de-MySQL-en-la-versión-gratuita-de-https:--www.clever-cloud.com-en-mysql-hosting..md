@@ -1,1 +1,1 @@
-.
+![Candidatos](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/candidatos.png?raw=true).
