@@ -1,1 +1,2 @@
-.
+![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/Validaci%C3%B3n1.jpg?raw=true)
+![](https://github.com/SebastianArango1222/equipo7_fbm11_2020/blob/master/Validaci%C3%B3n2.jpg?raw=true)
